@@ -1,32 +1,17 @@
-# If you prefer the allow list template instead of the deny list, see community template:
-# https://github.com/github/gitignore/blob/main/community/Golang/Go.AllowList.gitignore
-#
-# Binaries for programs and plugins
-*.exe
-*.exe~
-*.dll
-*.so
-*.dylib
+# Almacenamiento de compilación final de Wails
+build/bin/
 
-# Test binary, built with `go test -c`
-*.test
+# Dependencias de Node y empaquetado de Vite
+frontend/node_modules/
+frontend/dist/
 
-# Code coverage profiles and other test artifacts
-*.out
-coverage.*
-*.coverprofile
-profile.cov
+# Archivos autogenerados por Wails (se recrean solos al correr la app)
+frontend/wailsjs/
 
-# Dependency directories (remove the comment below to include it)
-# vendor/
+# Temporales del sistema y de editores de código
+.DS_Store
+.idea/
+.vscode/
+*.wails
 
-# Go workspace file
-go.work
-go.work.sum
-
-# env file
-.env
-
-# Editor/IDE
-# .idea/
-# .vscode/
+frontend/package.json.md5

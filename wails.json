@@ -1,0 +1,13 @@
+{
+  "name": "temp_clean",
+  "outputfilename": "temp_clean",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "assetdir": "./frontend/dist",
+  "author": {
+    "name": "ARCYNTRAR",
+    "email": "ar.contreras372@gmail.com"
+  }
+}
